@@ -10,5 +10,5 @@ __pycache__/
 tests/tmp/
 exemplos/*/logs/
 # demo: painéis em PNG (26 MB) ficam fora; cópia leve em exemplos/cordel/paineis-jpg/
-exemplos/*/saida/paineis/*.png
+exemplos/*/saida/paineis/# *.png
 **/saida/voz/narracao-crua.wav

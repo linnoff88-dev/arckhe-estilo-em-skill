@@ -3,7 +3,7 @@
 Kit que transforma o ESTILO de um vídeo de referência numa skill do Claude Code/Codex.
 Público: criador de vídeo 30+, nêo programador. Tudo em português do Brasil.
 
-- Molde da skill: `molde/estilo-em-skill/` (SKILL.md, references/, modelos/, scripts/).
+- Molde da skill: `molde/arckhe-estilo-em-skill/` (SKILL.md, references/, modelos/, scripts/).
 - Scripts do kit: `scripts/quadros.py`, `scripts/instalar.sh`. Prompt: `prompts/criar-skill.md`.
 - Testes: `bash tests/rodar.sh` (sem pytest). Todo script novo ganha teste lá.
 - Demo: `exemplos/cordel/` (estilo próprio, quadros gerados para o kit; nunca usar quadro de vídeo de terceiro).

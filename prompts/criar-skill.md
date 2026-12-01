@@ -34,8 +34,8 @@ só o TRATAMENTO (como rostos sêo desenhados), nêo quem é.
 14. **Frase de estilo**: um parágrafo curto e concreto (cores com hex, técnica, tipografia, motivo, o que evitar)
     para colar em TODO pedido de imagem.
 
-**Onde escrever:** preencha `molde/estilo-em-skill/references/estilo.md` copiado para `estilo/estilo.md`
-(copie o molde primeiro: `mkdir -p estilo && cp molde/estilo-em-skill/references/estilo.md estilo/estilo.md`).
+**Onde escrever:** preencha `molde/arckhe-estilo-em-skill/references/estilo.md` copiado para `estilo/estilo.md`
+(copie o molde primeiro: `mkdir -p estilo && cp molde/arckhe-estilo-em-skill/references/estilo.md estilo/estilo.md`).
 Troque TODOS os `PREENCHER`. Nenhum pode sobrar.
 
 **Depois:** instale a skill:

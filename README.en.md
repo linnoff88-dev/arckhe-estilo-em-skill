@@ -1,6 +1,6 @@
 # style-to-skill: every video in your style, just change the topic
 
-[![style-to-skill: turn your style into a skill](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![style-to-skill: turn your style into a skill](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ You see a video with a visual style you love, try to repeat it, and every video 
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
 
 🎬 Video: https://www.youtube.com/watch?v=bphIJzdykNU · Short: https://youtube.com/shorts/mSEYJ8zA-zU
 
@@ -163,7 +163,7 @@ The skill isn’t ready from the start. After each video, look at the final cont
 ```
 scripts/quadros.py, scripts/instalar.sh      ← steps 2 and 4
 prompts/criar-skill.md                       ← step 3
-molde/estilo-em-skill/                       ← the skill (SKILL.md, references/, modelos/, scripts/)
+molde/arckhe-estilo-em-skill/                       ← the skill (SKILL.md, references/, modelos/, scripts/)
 tests/rodar.sh                               ← tests
 exemplos/cordel/                             ← the complete demo
 ```

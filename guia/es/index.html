@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>estilo en skill — Todos tus videos con el mismo estilo, solo cambiando el tema</title>
 <meta name="description" content="Ves un video con un estilo visual que te encanta y no logras repetirlo. El método estilo en skill transforma el lenguaje visual de ese video en una skill de Claude Code o Codex: puedes hacer cuantos videos quieras con el mismo estilo, solo cambiando el tema. Kit gratis.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .brand,nav .links a.sec{white-space:nowrap}
   @media(max-width:1300px){nav .links{gap:14px;font-size:.86rem}}
@@ -87,7 +88,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -142,7 +143,7 @@
     <a class="sec" href="#tecnico">Kit (técnico)</a>
     <span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/estilo-em-skill" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-estilo-em-skill" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -155,17 +156,17 @@
       <p class="lead">Ves un video con un estilo visual que te encanta y no consigues repetirlo: cada video tuyo sale diferente y tu canal se queda sin identidad. Con el método <strong>estilo en skill</strong>, haces todos los videos que quieras con el estilo de ese video que admiras, solo cambiando el tema. Te muestro cómo.</p>
       <div class="cta">
         <a class="btn" href="#video">Entender en 3 minutos</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/estilo-em-skill" target="_blank" rel="noopener">Ver en GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-estilo-em-skill" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-es.jpg" alt="Tu estilo se convierte en skill: el estilo de un video que admiras se convierte en una skill que hace todos los videos que quieras, solo cambiando el tema" width="1400" height="788"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Tu estilo se convierte en skill: el estilo de un video que admiras se convierte en una skill que hace todos los videos que quieras, solo cambiando el tema" width="1400" height="788"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">En resumen</span>
   <p>Ves un video con un estilo visual que te encanta, intentas repetirlo y cada video tuyo termina con una apariencia diferente. <strong>estilo en skill</strong> es un kit gratis que estudia el lenguaje visual de ese video (colores, letras, composición, movimiento) y guarda todo en una skill, un archivo de instrucciones que Claude Code o Codex sigue. Después solo dices el tema y la skill hace el video completo con la misma apariencia: storyboard, escenas animadas, narración con una sola voz, música de fondo y una revisión antes de decir «listo». Es para quienes crean videos cortos y no programan; necesitas Claude Code o Codex, una herramienta que genere imágenes y tres programas gratis en la computadora.</p>
-  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/banner-grade-es.jpg" alt="Tu estilo se convierte en una skill: video de referencia, cuadros elegidos automáticamente, biblia del estilo, storyboard 2x3, escenas animadas, video final revisado" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
+  <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Tu estilo se convierte en una skill: video de referencia, cuadros elegidos automáticamente, biblia del estilo, storyboard 2x3, escenas animadas, video final revisado" loading="lazy" width="1400" height="788" style="width:100%;height:auto;display:block"></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -296,7 +297,7 @@
     <tr><td><code>scripts/quadros.py</code></td><td>extrae de 5 a 8 cuadros diferentes del video de referencia (cambio de escena + descarte de los parecidos) y crea la <code>folha.jpg</code></td></tr>
     <tr><td><code>prompts/criar-skill.md</code></td><td>el prompt que pegas en Claude Code o en Codex para escribir la biblia del estilo</td></tr>
     <tr><td><code>scripts/instalar.sh</code></td><td>instala la skill en Claude Code (<code>.claude/skills/</code>) o en Codex (<code>.agents/skills/</code>)</td></tr>
-    <tr><td><code>molde/estilo-em-skill/</code></td><td>el molde de la skill: <code>SKILL.md</code>, <code>references/</code> (biblia, reglas del storyboard y del video, lecciones), <code>modelos/</code> (pedidos de storyboard y de video) y <code>scripts/</code> (<code>cenas.py</code>, <code>pedido_storyboard.py</code>, <code>recortar.py</code>, <code>animar.py</code>, <code>narrar.py</code>, <code>montar.py</code>, <code>validar.py</code>, <code>folha.py</code>)</td></tr>
+    <tr><td><code>molde/arckhe-estilo-em-skill/</code></td><td>el molde de la skill: <code>SKILL.md</code>, <code>references/</code> (biblia, reglas del storyboard y del video, lecciones), <code>modelos/</code> (pedidos de storyboard y de video) y <code>scripts/</code> (<code>cenas.py</code>, <code>pedido_storyboard.py</code>, <code>recortar.py</code>, <code>animar.py</code>, <code>narrar.py</code>, <code>montar.py</code>, <code>validar.py</code>, <code>folha.py</code>)</td></tr>
     <tr><td><code>tests/rodar.sh</code></td><td>las pruebas del kit, sin pytest</td></tr>
     <tr><td><code>exemplos/cordel/</code></td><td>la demo completa: referencia, cuadros, biblia, skill instalada, storyboards, guion, paneles, video final, manifiesto y <code>LICOES.md</code></td></tr>
   </table></div>
@@ -326,7 +327,7 @@
 <pre><span class="k">ffmpeg -version</span>
 <span class="k">python3 --version</span>
 <span class="k">python3 -c "import PIL; print('Pillow ok')"</span>
-<span class="k">git clone https://github.com/linnoff88-dev/estilo-em-skill</span>
+<span class="k">git clone https://github.com/linnoff88-dev/arckhe-estilo-em-skill</span>
 <span class="k">cd estilo-em-skill</span></pre>
 </div></section>
 
@@ -351,7 +352,7 @@
     <h3>Pídele a la IA que escriba la biblia del estilo</h3>
     <p>Copia la plantilla de la biblia, abre Claude Code (<code>claude</code>) o Codex (<code>codex</code>) en la carpeta del kit y pega el texto de <code>prompts/criar-skill.md</code> (la parte después de la línea de tres guiones). La IA revisa los fotogramas, completa la biblia y crea una imagen de prueba con un tema nuevo. Revisa los colores y «qué no hacer». Al final, no debe quedar ningún <code>PREENCHER</code>.</p>
 <pre><span class="k">mkdir -p estilo</span>
-<span class="k">cp molde/estilo-em-skill/references/estilo.md estilo/estilo.md</span>
+<span class="k">cp molde/arckhe-estilo-em-skill/references/estilo.md estilo/estilo.md</span>
 <span class="c"># después de que la IA complete la biblia, este número debe ser 0:</span>
 <span class="k">grep -c PREENCHER estilo/estilo.md</span></pre>
   </div></div>
@@ -369,7 +370,7 @@
 <span class="k">bash scripts/instalar.sh meu-estilo claude --estilo estilo/estilo.md --destino ~/.claude/skills/meu-estilo</span></pre>
     <p><b>Instalación manual</b> (Mac, o si falla el script): copia la plantilla, añade tu biblia y cambia el nombre en el encabezado de <code>SKILL.md</code>. Para Codex, cambia <code>.claude/skills</code> por <code>.agents/skills</code>.</p>
 <pre><span class="k">mkdir -p .claude/skills/meu-estilo</span>
-<span class="k">cp -R molde/estilo-em-skill/. .claude/skills/meu-estilo/</span>
+<span class="k">cp -R molde/arckhe-estilo-em-skill/. .claude/skills/meu-estilo/</span>
 <span class="k">cp estilo/estilo.md .claude/skills/meu-estilo/references/estilo.md</span>
 <span class="k">perl -pi -e 's/\{\{NOME_DO_ESTILO\}\}/meu-estilo/g' .claude/skills/meu-estilo/SKILL.md</span></pre>
     <p>Después de instalar, abre una sesión nueva de Claude Code o Codex en esa carpeta para que pueda detectar la skill.</p>
@@ -462,7 +463,7 @@ PASSOU: vídeo conferido, pode dizer pronto.</pre>
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">ffmpeg</div><div class="pill">Pillow</div><div class="pill">sin API</div><div class="pill">MIT</div>
     <p style="margin-top:18px">estilo en skill · todos tus videos en el mismo estilo ·
-      <a href="https://github.com/linnoff88-dev/estilo-em-skill">linnoff88-dev/estilo-em-skill</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-estilo-em-skill">linnoff88-dev/estilo-em-skill</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

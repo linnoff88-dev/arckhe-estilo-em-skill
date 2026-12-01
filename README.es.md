@@ -1,6 +1,6 @@
 # estilo en skill: todos tus videos con el mismo estilo, cambiando solo el tema
 
-[![estilo en skill: convierte tu estilo en una skill](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![estilo en skill: convierte tu estilo en una skill](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Ves un video con un estilo visual que te encanta, intentas repetirlo y cada vide
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (página de presentación + paso a paso): **https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
 
 🎬 Video: https://www.youtube.com/watch?v=bphIJzdykNU · Short: https://youtube.com/shorts/mSEYJ8zA-zU
 
@@ -178,7 +178,7 @@ funcionó fue cambiar el script (`--respiro`). Consulta `exemplos/cordel/LICOES.
 ```
 scripts/quadros.py, scripts/instalar.sh      ← pasos 2 y 4
 prompts/criar-skill.md                       ← paso 3
-molde/estilo-em-skill/                       ← la skill (SKILL.md, references/, modelos/, scripts/)
+molde/arckhe-estilo-em-skill/                       ← la skill (SKILL.md, references/, modelos/, scripts/)
 tests/rodar.sh                               ← pruebas
 exemplos/cordel/                             ← la demo completa
 ```
