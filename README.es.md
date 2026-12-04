@@ -1,6 +1,6 @@
 # estilo en skill: todos tus videos con el mismo estilo, cambiando solo el tema
 
-[![estilo en skill: convierte tu estilo en una skill](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
+[![estilo en skill: convierte tu estilo en una skill](https://linnoff88-dev.github.io/arckhe-estilo-em-skill/guia/)](https://linnoff88-dev.github.io/arckhe-estilo-em-skill/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
